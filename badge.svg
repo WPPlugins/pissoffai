@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31" shape-rendering="crispEdges">
+  <rect width="88" height="31" fill="#121212"/>
+  <rect x="1" y="1" width="86" height="29" fill="#ffd400"/>
+  <rect x="1" y="1" width="29" height="29" fill="#ff3b1f"/>
+  <rect x="30" y="1" width="1" height="29" fill="#121212"/>
+  <rect x="14" y="4" width="3" height="3" fill="#fff"/>
+  <rect x="9" y="7" width="13" height="10" fill="#fff"/>
+  <rect x="11" y="9" width="3" height="3" fill="#121212"/>
+  <rect x="17" y="9" width="3" height="3" fill="#121212"/>
+  <rect x="12" y="14" width="7" height="1" fill="#121212"/>
+  <rect x="11" y="19" width="9" height="7" fill="#fff"/>
+  <rect x="13" y="21" width="5" height="3" fill="#121212"/>
+  <text x="59" y="14" font-family="Verdana, Tahoma, sans-serif" font-size="9" font-weight="bold" fill="#121212" text-anchor="middle" textLength="50" lengthAdjust="spacingAndGlyphs">pissoffAI</text>
+  <text x="59" y="25" font-family="Courier New, monospace" font-size="7" fill="#121212" text-anchor="middle" textLength="50" lengthAdjust="spacingAndGlyphs">bots: denied</text>
+</svg>
